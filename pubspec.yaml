@@ -21,5 +21,5 @@ flutter:
   uses-material-design: true
 
   assets:
-    - "Elevia back.jpeg"
-    - "624578137_788958753538336_9051384704409831895_n.png"
+    - assets/elevia_back.jpeg
+    - assets/logo.png
